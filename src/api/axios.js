@@ -3,7 +3,7 @@ import { getToken, logout } from "../utils/auth";
 
 // 🔹 Base URL from Vite env (local / prod safe)
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "https://tryvoapp.onrender.com/",
+  baseURL: import.meta.env.VITE_API_BASE_URL,
   withCredentials: false,
   timeout: 15000,
 });
